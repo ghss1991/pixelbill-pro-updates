@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Download PixelBill Pro Setup</title>
+  <meta http-equiv="refresh" content="0; url=https://github.com/ghss1991/pixelbill-pro-updates/releases/download/v1.6.0/PixelBill-Pro-Setup.exe" />
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #0f172a;
+      color: #f8fafc;
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      padding: 20px;
+    }
+    .card {
+      max-width: 440px;
+      width: 100%;
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 14px;
+      padding: 28px 24px;
+      text-align: center;
+      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 54px;
+      height: 54px;
+      border-radius: 14px;
+      background: #2563eb;
+      color: #fff;
+      font-size: 22px;
+      font-weight: 800;
+      margin-bottom: 14px;
+    }
+    h1 { margin: 0 0 8px; font-size: 20px; }
+    p { margin: 0 0 20px; font-size: 14px; color: #94a3b8; line-height: 1.5; }
+    a.btn {
+      display: inline-block;
+      background: #2563eb;
+      color: #fff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 11px 22px;
+      border-radius: 9px;
+    }
+    a.btn:hover { background: #1d4ed8; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="badge">PB</div>
+    <h1>PixelBill Pro Setup</h1>
+    <p>Your download should start automatically. If it doesn't start within a few seconds, click the button below.</p>
+    <a id="dlBtn" class="btn" href="https://github.com/ghss1991/pixelbill-pro-updates/releases/download/v1.6.0/PixelBill-Pro-Setup.exe">Download Setup (.exe)</a>
+  </div>
+  <script>
+    const SETUP_URL = "https://github.com/ghss1991/pixelbill-pro-updates/releases/download/v1.6.0/PixelBill-Pro-Setup.exe";
+    document.getElementById("dlBtn").href = SETUP_URL;
+    window.location.replace(SETUP_URL);
+  </script>
+</body>
+</html>
